@@ -23,10 +23,11 @@ A simple landing page project I built while learning HTML and CSS, with some add
 - HTML5
 - CSS3 (Flexbox)
 
-## 🚀 How to View
+## 🚀 View live:
 
-Clone the repository and open `index.html` in your browser:
+**[Live Demo](https://babyyoda-bee-boop.github.io/Flexbox-Landing-Page-Demo/)**
 
+Or clone the repository and open `index.html` in your browser:
 ```bash
 git clone https://github.com/BabyYoda-bee-boop/Flexbox-Landing-Page-Demo.git
 cd Flexbox-Landing-Page-Demo
